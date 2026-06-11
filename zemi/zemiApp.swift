@@ -1,0 +1,17 @@
+//
+//  zemiApp.swift
+//  zemi
+//
+//  Created by 大竹悠翔 on 2026/06/11.
+//
+
+import SwiftUI
+
+@main
+struct zemiApp: App {
+    var body: some Scene {
+        WindowGroup {
+            ContentView()
+        }
+    }
+}
